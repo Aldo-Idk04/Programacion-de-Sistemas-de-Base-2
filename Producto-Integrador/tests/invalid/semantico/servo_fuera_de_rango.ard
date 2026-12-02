@@ -1,0 +1,4 @@
+# Un servo estandar solo gira de 0 a 180 grados.
+configurar pin D9 como salida
+
+mover servo D9 a 400 grados

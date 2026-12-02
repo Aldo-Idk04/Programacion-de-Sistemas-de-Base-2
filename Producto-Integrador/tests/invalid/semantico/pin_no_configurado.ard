@@ -1,0 +1,5 @@
+# El pin 7 nunca se configuro con 'configurar pin 7 como salida'.
+# Sintacticamente valido, pero el .ino no encenderia nada.
+configurar pin 13 como salida
+
+encender led 7

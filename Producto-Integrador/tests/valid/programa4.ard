@@ -1,0 +1,15 @@
+# programa 4 - semaforo con tres leds y repeticion
+configurar pin 11 como salida
+configurar pin 12 como salida
+configurar pin 13 como salida
+
+repetir 5 veces
+    encender led 11 durante 3 segundos
+    encender led 12 durante 1 segundos
+    encender led 13 durante 3 segundos
+    esperar 500 ms
+fin_repetir
+
+apagar led 11
+apagar led 12
+apagar led 13

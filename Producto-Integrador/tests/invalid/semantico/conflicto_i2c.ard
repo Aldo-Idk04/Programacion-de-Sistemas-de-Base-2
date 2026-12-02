@@ -1,0 +1,6 @@
+# La pantalla LCD usa el bus I2C, que ocupa A4 y A5 en Arduino Uno.
+# Configurar A4 para otra cosa choca con la pantalla.
+configurar pin A4 como entrada
+
+leer sensor en A4 como humedad
+escribir pantalla "Humedad alta"

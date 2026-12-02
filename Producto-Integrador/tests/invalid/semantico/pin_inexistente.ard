@@ -1,0 +1,4 @@
+# Arduino Uno llega hasta D13; el pin 99 no existe.
+configurar pin 99 como salida
+
+encender led 99

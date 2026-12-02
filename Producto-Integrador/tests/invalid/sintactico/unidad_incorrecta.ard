@@ -1,0 +1,4 @@
+# 'leer sensor' exige 'como <variable>': sin destino el valor se pierde.
+configurar pin A0 como entrada
+
+leer sensor en A0

@@ -1,0 +1,4 @@
+# Falta la palabra 'grados' al final.
+configurar pin D9 como salida
+
+mover servo D9 a 90

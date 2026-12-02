@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700">
+<rect width="760" height="700" fill="#FFFFFF"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#73726C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text x="380" y="40" text-anchor="middle" font-family="Segoe UI,Arial" font-size="19" font-weight="600" fill="#1F3864">Arquitectura del compilador ArduinoEspanol</text>
+<rect x="170" y="68" width="420" height="74" rx="10" fill="#E6F1FB" stroke="#378ADD" stroke-width="1.2"/>
+<text x="380" y="98" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="600" fill="#0C447C">Codigo fuente .ard</text>
+<text x="380" y="121" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#378ADD">configurar pin 13 como salida</text>
+<line x1="380" y1="142" x2="380" y2="164" stroke="#73726C" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="170" y="170" width="420" height="74" rx="10" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.2"/>
+<text x="380" y="200" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="600" fill="#3C3489">FASE 1 - Analisis lexico</text>
+<text x="380" y="223" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#7F77DD">ANTLR  ->  lista de tokens</text>
+<line x1="380" y1="244" x2="380" y2="266" stroke="#73726C" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="170" y="272" width="420" height="74" rx="10" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.2"/>
+<text x="380" y="302" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="600" fill="#3C3489">FASE 2 - Analisis sintactico</text>
+<text x="380" y="325" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#7F77DD">ANTLR  ->  arbol de parseo</text>
+<line x1="380" y1="346" x2="380" y2="368" stroke="#73726C" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="170" y="374" width="420" height="74" rx="10" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.2"/>
+<text x="380" y="404" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="600" fill="#3C3489">FASE 3 - Analisis semantico</text>
+<text x="380" y="427" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#7F77DD">Visitor  ->  tabla de simbolos</text>
+<line x1="380" y1="448" x2="380" y2="470" stroke="#73726C" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="170" y="476" width="420" height="74" rx="10" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.2"/>
+<text x="380" y="506" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="600" fill="#3C3489">FASE 4 - Generacion de codigo</text>
+<text x="380" y="529" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#7F77DD">Visitor  ->  codigo Arduino</text>
+<line x1="380" y1="550" x2="380" y2="572" stroke="#73726C" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="170" y="578" width="420" height="74" rx="10" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.2"/>
+<text x="380" y="608" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="600" fill="#0F6E56">Codigo producto .ino</text>
+<text x="380" y="631" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#1D9E75">digitalWrite(13, HIGH);</text>
+<text x="380" y="686" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12.5" fill="#5F5E5A">Si una fase encuentra errores, el pipeline se detiene: las siguientes no se ejecutan.</text>
+</svg>

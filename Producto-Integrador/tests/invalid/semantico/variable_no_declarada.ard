@@ -1,0 +1,6 @@
+# 'temperatura' no existe: ningun 'leer ... como temperatura' la creo.
+configurar pin 13 como salida
+
+si temperatura > 30 entonces
+    encender led 13
+fin_si

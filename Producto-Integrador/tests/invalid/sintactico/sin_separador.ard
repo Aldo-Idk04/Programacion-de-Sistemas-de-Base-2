@@ -1,0 +1,6 @@
+# 'grados' es unidad de angulo, no de tiempo.
+# Antes de separar unidadTiempo de GRADOS, esto era valido.
+configurar pin 13 como salida
+
+encender led 13
+esperar 500 grados

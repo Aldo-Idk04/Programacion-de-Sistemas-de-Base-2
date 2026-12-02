@@ -1,0 +1,14 @@
+# programa 1 de prueba
+configurar pin 13 como salida
+configurar pin A0 como entrada
+
+encender led 13
+esperar 500 ms
+apagar led 13
+
+leer sensor en A0 como luz
+si luz > 512 entonces
+    encender led 13
+sino
+    apagar led 13
+fin_si

@@ -1,0 +1,8 @@
+# Falta el segundo operando de la comparacion.
+configurar pin 13 como salida
+configurar pin A0 como entrada
+
+leer sensor en A0 como luz
+si luz > entonces
+    encender led 13
+fin_si

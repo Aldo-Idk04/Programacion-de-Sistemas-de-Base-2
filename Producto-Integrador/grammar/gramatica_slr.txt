@@ -1,0 +1,77 @@
+# ═══════════════════════════════════════════════════════════════
+#  Gramatica de ArduinoEspanol en BNF pura, para construir las
+#  tablas SLR(1).
+#
+#  Formato:  izquierda -> simbolo simbolo simbolo
+#            izquierda -> vacio          (produccion epsilon)
+#            '|' separa alternativas de la misma izquierda
+#
+#  Los terminales van en MAYUSCULAS y son los mismos nombres de
+#  token que emite ArduinoEspanolLexer.g4. Los no terminales van
+#  en minusculas.
+#
+#  DIFERENCIA CON LA GRAMATICA ANTLR
+#  ---------------------------------
+#  ANTLR usa EBNF ( * ? | ), que no sirve para tablas LR. Aqui todo
+#  se expande a produccion recursiva o a alternativas explicitas.
+#
+#  Ademas SEP es un terminal sintetico: el driver colapsa uno o mas
+#  NUEVA_LINEA / PUNTO_COMA consecutivos en un solo SEP, y agrega uno
+#  al final si el archivo no termina con salto de linea. Eso convierte
+#  el separador en TERMINADOR de instruccion:
+#
+#      linea -> instruccion SEP
+#
+#  y con eso la gramatica queda libre de conflictos. Con el separador
+#  opcional al inicio y al final (como en el .g4) aparecen conflictos
+#  desplazar/reducir clasicos de los delimitadores opcionales.
+# ═══════════════════════════════════════════════════════════════
+
+programa -> lista
+
+lista -> lista linea
+lista -> vacio
+
+linea -> instruccion SEP
+
+# ── instrucciones simples ──────────────────────────────────────
+
+instruccion -> CONFIGURAR PIN pin COMO modo
+instruccion -> ENCENDER componente pin
+instruccion -> ENCENDER componente pin duracion
+instruccion -> APAGAR componente pin
+instruccion -> ESPERAR NUMERO unidadTiempo
+instruccion -> MOVER SERVO pin A NUMERO GRADOS
+instruccion -> LEER SENSOR EN pin COMO IDENTIFICADOR
+instruccion -> ESCRIBIR PANTALLA CADENA
+instruccion -> ESCRIBIR PANTALLA IDENTIFICADOR
+instruccion -> ESCRIBIR componente pin valorDigital
+
+duracion -> DURANTE NUMERO unidadTiempo
+
+# ── bloques ────────────────────────────────────────────────────
+
+instruccion -> REPETIR NUMERO VECES SEP lista FIN_REPETIR
+instruccion -> SI condicion ENTONCES SEP lista FIN_SI
+instruccion -> SI condicion ENTONCES SEP lista SINO SEP lista FIN_SI
+
+# ── auxiliares ─────────────────────────────────────────────────
+
+condicion -> operando operadorRel operando
+
+operando -> NUMERO
+operando -> PIN_ANALOGICO
+operando -> PIN_DIGITAL
+operando -> IDENTIFICADOR
+
+operadorRel -> MAYOR | MENOR | MAYOR_IGUAL | MENOR_IGUAL | IGUAL | DIFERENTE
+
+pin -> NUMERO | PIN_DIGITAL | PIN_ANALOGICO
+
+modo -> ENTRADA | SALIDA | ENTRADA_PULLUP
+
+componente -> LED | SENSOR | SERVO | BUZZER | MOTOR | BOTON | PANTALLA
+
+valorDigital -> ALTO | BAJO
+
+unidadTiempo -> MS | SEGUNDOS

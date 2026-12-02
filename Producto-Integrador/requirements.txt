@@ -1,0 +1,9 @@
+# Dependencias de ArduinoEspanol
+#   pip install -r requirements.txt
+#
+# Solo se necesita el runtime de ANTLR para EJECUTAR el compilador.
+# La herramienta que GENERA el codigo del analizador (antlr4-tools +
+# Java 11+) solo hace falta si se modifican los archivos .g4, porque
+# src/generated/ ya viene incluido en el repositorio.
+
+antlr4-python3-runtime==4.13.2

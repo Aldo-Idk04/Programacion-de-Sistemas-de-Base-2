@@ -1,0 +1,17 @@
+# programa 2 de prueba - servo, buzzer y motor
+configurar pin D9 como salida
+configurar pin D6 como salida
+configurar pin D7 como salida
+configurar pin A1 como entrada_pullup
+
+mover servo D9 a 0 grados
+esperar 500 ms
+mover servo D9 a 90 grados
+esperar 500 ms
+
+leer sensor en A1 como pulsador
+si pulsador < 512 entonces
+    escribir buzzer D6 alto
+sino
+    apagar motor D7
+fin_si

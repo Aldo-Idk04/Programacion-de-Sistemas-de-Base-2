@@ -1,0 +1,31 @@
+# programa 5 - estacion de monitoreo: sensor, pantalla, servo y alarma
+configurar pin A0 como entrada
+configurar pin A3 como entrada
+configurar pin D9 como salida
+configurar pin D10 como salida
+configurar pin 13 como salida
+
+escribir pantalla "Estacion activa"
+
+repetir 10 veces
+    leer sensor en A0 como luz
+    leer sensor en A3 como humedad
+
+    escribir pantalla luz
+
+    si luz < 300 entonces
+        encender led 13
+        mover servo D9 a 180 grados
+    sino
+        apagar led 13
+        mover servo D9 a 0 grados
+    fin_si
+
+    si humedad >= 700 entonces
+        encender buzzer D10 durante 500 ms
+    fin_si
+
+    esperar 2 segundos
+fin_repetir
+
+escribir pantalla "Fin del ciclo"

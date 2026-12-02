@@ -1,0 +1,7 @@
+# error sintactico: 'boton' es palabra reservada, no puede ser variable
+configurar pin A1 como entrada
+
+leer sensor en A1 como boton
+si boton < 512 entonces
+    encender led 13
+fin_si

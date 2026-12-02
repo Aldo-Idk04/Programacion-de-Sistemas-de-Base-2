@@ -1,0 +1,6 @@
+# probando con errores 2
+configurar pin D5 como salida
+
+mover servo D5 a 90$ grados
+esperar 100 % ms
+/* comentario sin cierre

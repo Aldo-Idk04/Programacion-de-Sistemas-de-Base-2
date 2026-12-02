@@ -1,0 +1,17 @@
+# programa 3 - durante, cadenas, punto y coma, repetir
+configurar pin 13 como salida
+configurar pin D8 como salida
+configurar pin A2 como entrada
+
+repetir 3 veces
+    encender led 13 durante 250 ms
+    esperar 1 segundos
+fin_repetir
+
+leer sensor en A2 como temperatura
+escribir pantalla "Temperatura actual:"
+escribir pantalla temperatura
+
+si temperatura >= 30 entonces
+    encender buzzer D8 durante 2 segundos; apagar led 13
+fin_si

@@ -1,0 +1,5 @@
+# 'fin_si' sin un 'si' que lo abra.
+configurar pin 13 como salida
+
+encender led 13
+fin_si

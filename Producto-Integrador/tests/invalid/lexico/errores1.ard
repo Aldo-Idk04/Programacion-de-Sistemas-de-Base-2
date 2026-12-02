@@ -1,0 +1,8 @@
+# probando con errores 1
+configurar pin 13 como salida
+
+encender led @13
+si A0 = 512 entonces
+    encender led 13
+fin_si
+apagar led 13 &
