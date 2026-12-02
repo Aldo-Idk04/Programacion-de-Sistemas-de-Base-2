@@ -22,10 +22,10 @@ cero.
 
 | Nombre                         | Matrícula   |
 | ------------------------------ | ----------- |
-| Gomez Rubio Iram Said          | a2223330159 |
-| Reyes Avalos Joshua Emmanuel   | a2223330185 |
-| Contreras Morales Ricardo Axel | a2223330147 |
-| Serrano Vargas Aldo Antonio    | a2223330198 |
+| Gomez Rubio Iram Said          | 2223330159 |
+| Reyes Avalos Joshua Emmanuel   | 2223330185 |
+| Contreras Morales Ricardo Axel | 2223330147 |
+| Serrano Vargas Aldo Antonio    | 2223330198 |
 
 ## Qué hace
 
