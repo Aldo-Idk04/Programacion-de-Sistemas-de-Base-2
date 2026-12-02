@@ -1,6 +1,5 @@
-# 'grados' es unidad de angulo, no de tiempo.
-# Antes de separar unidadTiempo de GRADOS, esto era valido.
+# Dos instrucciones en la misma linea sin ';' de por medio.
+# Valida que el salto de linea sea separador OBLIGATORIO.
 configurar pin 13 como salida
 
-encender led 13
-esperar 500 grados
+encender led 13 apagar led 13

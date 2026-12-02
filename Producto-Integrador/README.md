@@ -15,27 +15,30 @@ cero.
 | ----------- | ---------------------------------- |
 | Materia     | Programación de Sistemas de Base 2 |
 | Institución | Universidad Autónoma de Tamaulipas |
-| Semestre    | 9.º Semestre (2026-3)              |
+| Semestre    | 9.º semestre (periodo 2026-3)      |
 | Profesor    | Muñoz Quintero Dante Adolfo        |
 
 ## Integrantes del Equipo
 
-| Nombre                         | Matrícula  |
-| ------------------------------ | ---------- |
-| Reyes Avalos Joshua Emmanuel   | 2223330185 |
-| Serrano Vargas Aldo Antonio    | 2223330198 |
-| Contreras Morales Ricardo Axel | 2223330147 |
-| Gómez Rubio Iram Said          | 2223330159 |
+| Nombre                         | Matrícula   |
+| ------------------------------ | ----------- |
+| Gomez Rubio Iram Said          | a2223330159 |
+| Reyes Avalos Joshua Emmanuel   | a2223330185 |
+| Contreras Morales Ricardo Axel | a2223330147 |
+| Serrano Vargas Aldo Antonio    | a2223330198 |
 
 ## Qué hace
 
 Entrada — `tests/valid/programa1.ard`:
 
 ```
+# programa 1 de prueba
 configurar pin 13 como salida
 configurar pin A0 como entrada
 
-encender led 13 durante 500 ms
+encender led 13
+esperar 500 ms
+apagar led 13
 
 leer sensor en A0 como luz
 si luz > 512 entonces
@@ -48,6 +51,9 @@ fin_si
 Salida — `examples/programa1.ino`:
 
 ```cpp
+// Generado automaticamente por ArduinoEspanol
+// Fuente: programa1.ard
+
 int luz = 0;
 
 void setup() {
@@ -85,9 +91,17 @@ de símbolos, el segundo genera el código consultándola. Esto es necesario
 porque los `#include` y las declaraciones globales van al principio del
 `.ino`, pero solo se conocen después de haber leído todo el programa.
 
+### Gramática
+
+![Árbol de producciones de la gramática](docs/diagrama_gramatica.png)
+
+Las reglas completas están en `grammar/ArduinoEspanolParser.g4`; su
+versión BNF, en `grammar/gramatica_slr.txt`.
+
 ## Instalación
 
-Requisitos: **Python 3.10+**
+Requisitos: **Python 3.12 o superior** (probado con Python 3.12 y 3.13 en
+Windows).
 
 ```powershell
 pip install -r requirements.txt
@@ -232,6 +246,15 @@ correcta**.
 | `tests/invalid/sintactico/` | 10 | fallan en la fase 2 |
 | `tests/invalid/semantico/` | 6 | fallan en la fase 3 |
 
+## Documentación
+
+| Archivo | Contenido |
+|---|---|
+| `docs/entregable_final.pdf` | Especificación, implementación y demostración funcional |
+| `docs/arquitectura.png` | Diagrama de las cuatro fases del compilador |
+| `docs/diagrama_gramatica.png` | Árbol de producciones de la gramática |
+| `docs/design_decisions.md` | Decisiones de diseño y su justificación |
+
 ## Estructura del Proyecto
 
 ```
@@ -260,10 +283,11 @@ ArduinoEspanol/
 │   └── invalid/{lexico,sintactico,semantico}/
 ├── examples/                      los .ard con su .ino generado
 ├── docs/
-│   ├── arquitectura.png           diagrama de fases del compilador
-│   ├── diagrama_gramatica.png     diagrama de producciones de la gramática
-│   ├── decisiones_diseno.md       decisiones técnicas de diseño
-│   └── entregable_final.pdf       documentación y demostración funcional
+│   ├── entregable_final.pdf       documento entregable
+│   ├── arquitectura.png           diagrama de arquitectura
+│   ├── diagrama_gramatica.png     árbol de producciones
+│   └── design_decisions.md        decisiones de diseño
+├── capturas/
 └── requirements.txt
 ```
 

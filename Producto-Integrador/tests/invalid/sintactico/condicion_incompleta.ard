@@ -1,5 +1,8 @@
-# 'fin_si' sin un 'si' que lo abra.
+# Falta el segundo operando de la comparacion.
 configurar pin 13 como salida
+configurar pin A0 como entrada
 
-encender led 13
+leer sensor en A0 como luz
+si luz > entonces
+    encender led 13
 fin_si

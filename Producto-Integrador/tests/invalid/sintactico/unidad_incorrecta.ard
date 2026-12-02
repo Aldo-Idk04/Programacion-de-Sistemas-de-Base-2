@@ -1,4 +1,6 @@
-# 'leer sensor' exige 'como <variable>': sin destino el valor se pierde.
-configurar pin A0 como entrada
+# 'grados' es unidad de angulo, no de tiempo.
+# Antes de separar unidadTiempo de GRADOS, esto era valido.
+configurar pin 13 como salida
 
-leer sensor en A0
+encender led 13
+esperar 500 grados

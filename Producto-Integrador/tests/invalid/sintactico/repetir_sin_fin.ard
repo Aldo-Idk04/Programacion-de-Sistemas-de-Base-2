@@ -1,5 +1,6 @@
-# Dos instrucciones en la misma linea sin ';' de por medio.
-# Valida que el salto de linea sea separador OBLIGATORIO.
+# Bloque 'repetir' que nunca se cierra con 'fin_repetir'.
 configurar pin 13 como salida
 
-encender led 13 apagar led 13
+repetir 3 veces
+    encender led 13
+    esperar 500 ms

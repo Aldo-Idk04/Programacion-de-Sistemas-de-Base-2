@@ -1,4 +1,3 @@
-# Falta la palabra 'grados' al final.
-configurar pin D9 como salida
-
-mover servo D9 a 90
+# Falta 'como <modo>'.
+configurar pin 13
+encender led 13
