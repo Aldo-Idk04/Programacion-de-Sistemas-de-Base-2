@@ -287,7 +287,6 @@ ArduinoEspanol/
 │   ├── arquitectura.png           diagrama de arquitectura
 │   ├── diagrama_gramatica.png     árbol de producciones
 │   └── design_decisions.md        decisiones de diseño
-├── capturas/
 └── requirements.txt
 ```
 
